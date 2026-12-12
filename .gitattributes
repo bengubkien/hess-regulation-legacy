@@ -1,1 +1,4 @@
+informe/* linguist-documentation
 informe/** linguist-documentation
+*.tex linguist-documentation
+*.html linguist-generated
